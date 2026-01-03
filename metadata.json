@@ -1,0 +1,8 @@
+
+{
+  "name": "Rajiv Gandhi Polytechnic Musafirkhana",
+  "description": "Official professional website for Rajiv Gandhi Polytechnic, Musafirkhana, Amethi, featuring courses in Civil, Mechanical, and Electrical Engineering, and top-tier campus placements.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
